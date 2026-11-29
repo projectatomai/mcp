@@ -4,7 +4,6 @@ Local Mac integrations for the Project ATOM apps Jotley, Inkspring, OpenTalon, T
 
 | App | Plugin | Setup |
 |---|---|---|
-| Protomota (remote, talk to our team) | `protomota-contact-mcp` | [Protomota MCP setup](https://protomota.com/mcp#agent) |
 | Jotley | `protomota-jotley-mcp` | [Jotley setup](https://jotley.ai/mcp) |
 | Inkspring | `protomota-inkspring-mcp` | [Inkspring setup](plugins/inkspring-mcp/README.md) |
 | OpenTalon | `protomota-opentalon-mcp` | [OpenTalon setup](plugins/opentalon-mcp/README.md) |
@@ -13,6 +12,6 @@ Local Mac integrations for the Project ATOM apps Jotley, Inkspring, OpenTalon, T
 
 In Claude Code, add this marketplace with `/plugin marketplace add projectatomai/mcp`, then install the plugin you want. For example, run `/plugin install protomota-jotley-mcp@protomota-mcp`. Follow the plugin’s README to enter the connection values shown in your Mac app.
 
-The Protomota MCP server runs at `https://protomota.com/mcp` and needs nothing installed; any MCP-capable agent can connect to that URL. The app MCP servers run inside their respective apps. Check [the Project ATOM app directory](https://projectatom.ai/apps) for Mac availability and [the app skills](https://github.com/projectatomai/skills). Start with a read-only request and use a disposable item for your first write. Turn MCP access off in the app to revoke its connection.
+Each MCP server runs inside its respective app. Check [the Project ATOM app directory](https://projectatom.ai/apps) for Mac availability and [the app skills](https://github.com/projectatomai/skills). Start with a read-only request and use a disposable item for your first write. Turn MCP access off in the app to revoke its connection.
 
 The plugin files and skills here are public domain (Unlicense). See each app’s own terms for the app itself.
