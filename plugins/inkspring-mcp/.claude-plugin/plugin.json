@@ -5,9 +5,9 @@
   "license": "Unlicense",
   "description": "Find project research, save post ideas and images, and edit unpublished drafts and newsletters in Inkspring.",
   "author": {
-    "name": "Protomota, LLC",
-    "url": "https://protomota.com/"
+    "name": "Project ATOM",
+    "url": "https://projectatom.ai/"
   },
-  "homepage": "https://protomota.com/mcp#inkspring-claude",
-  "repository": "https://github.com/protomota/mcp"
+  "homepage": "https://github.com/projectatomai/mcp/tree/main/plugins/inkspring-mcp",
+  "repository": "https://github.com/projectatomai/mcp"
 }

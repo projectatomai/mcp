@@ -5,9 +5,9 @@
   "license": "Unlicense",
   "description": "Bring Glimmer’s daily lesson and coaching practice into a dashboard, save a practice to a daily plan and sync completion through the local Mac app.",
   "author": {
-    "name": "Protomota, LLC",
-    "url": "https://protomota.com/"
+    "name": "Project ATOM",
+    "url": "https://projectatom.ai/"
   },
   "homepage": "https://www.glimmertoday.com/mcp#claude-code",
-  "repository": "https://github.com/protomota/mcp"
+  "repository": "https://github.com/projectatomai/mcp"
 }

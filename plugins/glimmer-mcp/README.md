@@ -4,7 +4,7 @@ Use the current Glimmer for Mac in `/Applications` as a local coaching source fo
 
 1. Open Glimmer and finish setup. In **Settings → Agent access**, turn on **Share read-only summaries**.
 2. To let Claude log moments and check off tasks, also turn on **Let agents log and check off**.
-3. In Claude Code, run `/plugin marketplace add protomota/mcp`, then `/plugin install protomota-glimmer-mcp@protomota-mcp`.
+3. In Claude Code, run `/plugin marketplace add projectatomai/mcp`, then `/plugin install protomota-glimmer-mcp@protomota-mcp`.
 4. Start a new local session on the same Mac. Confirm the connector appears and ask for today’s glimmer.
 
 Glimmer doesn't need to be open. The journal stays on your Mac, and a connected agent may send what it reads to its AI provider. Turn off **Share read-only summaries** to revoke access.

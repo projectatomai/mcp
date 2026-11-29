@@ -1,4 +1,4 @@
-# Privacy for Protomota MCP plugins
+# Privacy for Project ATOM MCP plugins
 
 The plugins run in a local Claude Code session and connect to the matching Mac app on the same computer. The app controls whether MCP access is enabled and which operations are allowed. The plugin repository does not operate a hosted relay for MCP requests. Claude receives tool inputs and outputs under Anthropic’s own privacy terms when you ask Claude to use the connection.
 
@@ -6,9 +6,9 @@ The plugins run in a local Claude Code session and connect to the matching Mac a
 
 **Inkspring.** The Claude Marketplace plugin reads project and saved research data and can save post ideas, images, or unpublished writing. Attachments are copied into the local workspace. An image generation request sends its prompt to the image provider configured in Inkspring. [Inkspring privacy policy](https://inkspring.ai/privacy)
 
-**OpenTalon.** The connection reads and writes the local task database, which can include names, comments, attachments, and other information entered in a task. Edits remain in the local database until you remove them. Sending a task to an agent uses the provider and settings you selected. [Protomota privacy policy](https://protomota.com/privacy)
+**OpenTalon.** The connection reads and writes the local task database, which can include names, comments, attachments, and other information entered in a task. Edits remain in the local database until you remove them. Sending a task to an agent uses the provider and settings you selected. [OpenTalon privacy policy](https://opentalon.ai/privacy)
 
-Keep the app’s MCP setting off when you do not need it. Use disposable data for your first test. For privacy, support, or security reports, contact [Protomota](https://protomota.com/#contact).
+Keep the app’s MCP setting off when you do not need it. Use disposable data for your first test. For privacy, support, or security reports, use [Project ATOM feedback](https://projectatom.ai/apps#feedback).
 
 [Anthropic privacy policy](https://www.anthropic.com/legal/privacy)
 

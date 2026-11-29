@@ -5,9 +5,9 @@
   "license": "Unlicense",
   "description": "Search notes and read transcripts or summaries. Jotley’s in-app access setting governs which edits are allowed.",
   "author": {
-    "name": "Protomota, LLC",
-    "url": "https://protomota.com/"
+    "name": "Project ATOM",
+    "url": "https://projectatom.ai/"
   },
-  "homepage": "https://protomota.com/mcp#jotley-claude",
-  "repository": "https://github.com/protomota/mcp"
+  "homepage": "https://jotley.ai/mcp",
+  "repository": "https://github.com/projectatomai/mcp"
 }

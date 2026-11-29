@@ -1,8 +1,8 @@
 {
   "name": "protomota-mcp",
-  "description": "Protomota's MCP server plus local Mac integrations for Jotley, Inkspring, OpenTalon, Textley and Glimmer.",
+  "description": "Local Mac integrations for the Project ATOM apps Jotley, Inkspring, OpenTalon, Textley and Glimmer.",
   "owner": {
-    "name": "Protomota, LLC"
+    "name": "Project ATOM"
   },
   "plugins": [
     {
